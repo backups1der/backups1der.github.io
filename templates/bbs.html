@@ -16,23 +16,23 @@
         <small class="center">
           <a href="{{ page.permalink ~ "#→" }}">
             Entry from {{ page.date | date(format=("%B %d, %Y, %R")) }} (GMT +3)
-
           </a>
         </small>
 
-      {{- "# " ~ page.title | markdown | safe -}}
-      {#
+        {{- "# " ~ page.title | markdown | safe -}}
+        {#
 
-      {% if page.extra.accent_color %}
-        {{- page.extra.accent_color | markdown | safe -}}
-      {% endif %}
-      {{- section.extra.accent_color | markdown | safe -}}
-      #}
+        {% if page.extra.accent_color %}
+          {{- page.extra.accent_color | markdown | safe -}}
+        {% endif %}
+        {{- section.extra.accent_color | markdown | safe -}}
+        #}
 
-      {% if page.description %}
-        <small> {{- page.description | safe -}} </small>
-      {% endif %}
-      {{- page.content | markdown | safe -}}
+        {% if page.description %}
+          <small> {{- page.description | safe -}} </small>
+        {% endif %}
+
+        {{- page.content | markdown | safe -}}
       </li>
     {% endfor %}
   </ul>
