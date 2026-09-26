@@ -73,8 +73,8 @@ I know these people, and they _probably_ do know me:
   ```
 
   After that you should see this appear:
-  <ul class="badge-list flex">
-    <li><a href="https://anins1der.is-a.dev"><img src="/badges/anins1der.gif" class="pixels no-hover" alt="My badge"></a></li>
+  <ul class="badge-list">
+    <li><a href="https://anins1der.is-a.dev"><img src="/badges/anins1der.gif" class="pixels no-hover big" alt="My badge"></a></li>
     <li><=== Hover over this!</li>
   </ul>
   <small>I don't know why I got excited over what a normal badge pulls off pretty easily. I mean, it took 1-2 days, that's probably why.</small>

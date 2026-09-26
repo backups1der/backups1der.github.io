@@ -192,7 +192,7 @@ webrings = [
   { name = "Snug Ring", url = "https://snugnook.org/ring", previous = "https://snugnook.org/ring/anins1der.is-a.dev/previous", next = "https://snugnook.org/ring/anins1der.is-a.dev/next", random = "https://snugnook.org/ring/random" },
 ]
 
-note = "<small>stuff here</small>"
+note = '<img src="/badges/powered-by.webp" class="pixels" alt="Powered by Zo- just read what is on the left dawg" />'
 
 [extra.debug]
 # Display outlines around all elements
