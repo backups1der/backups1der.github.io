@@ -16,7 +16,8 @@ no_header = true
   Welcome to my little corner of the internet, where I share my shitty thoughts, ideas and projects <small>(for real this time)</small>.  
   I am the guy that wrote stuff here (no shit), added a few custom functionalies
   and ~~wrote~~ stole some styling from _mei_ friends' blogs that used this very same
-  theme.
+  theme.  
+  <figcaption>Oh yeah and if you see some stuff freaking out, then it's because I got my laptop confiscated and I only got access to my Bitwarden account on a phone just now (December 10, 2026; ~21:45). I don't feel comfortable editing huge files on a tiny device. Thank you for your understanding and your patience!</figcaption>
 
   <div class="buttons center big">
     <a href="#welcome" class="suggested">Welcome ↓</a>
