@@ -1,14 +1,16 @@
-ul.entry-list
+ul#entry-list
   display: flex
   flex-wrap: wrap
   justify-content: center
   margin-block-start: 2rem
   list-style: none
 
-  li
+  > li
     padding: 1rem 0.5rem
     margin: 0.25rem
     border: .125rem dashed var(--accent-highlight)
+    min-width: var(--sidebar-width)
+    max-width: var(--content-width)
 
     background-image: repeating-linear-gradient( -45deg, transparent 0, transparent 8px, var(--glass-bg-1) 8px, var(--glass-bg-1) 16px )
 

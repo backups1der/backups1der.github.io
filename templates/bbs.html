@@ -10,8 +10,18 @@
   <hr>
   {{- section.extra.bbs.header | markdown | safe -}}
 
-  <ul class="entry-list">
-    {% for page in section.pages %}
+  <ul id="entry-list">
+    {#
+    {%- if paginator.pages -%}
+      {%- set pages = paginator.pages -%}
+    #}
+    {%- if section.pages -%}
+      {%- set pages = section.pages -%}
+    {%- else -%}
+      {%- set pages = term.pages -%}
+    {%- endif -%}
+
+    {% for page in pages %}
       <li>
         <small class="center">
           <a href="{{ page.permalink ~ "#→" }}">
