@@ -1,7 +1,7 @@
 +++
 title = "Temporary entry"
 description = 'Copied from the "Hello, world." blost'
-updated = 2076-12-16T18:15:00Z
+updated = 2026-12-16T18:15:00Z
 
 [extra]
 banner = "card.png"
